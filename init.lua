@@ -1,0 +1,18 @@
+appname="Mhedhf工具箱"
+appver="3.12"
+appcode="25"
+appsdk="21"
+path_pattern=""
+packagename="com.androlua.w"
+theme="Theme_Black_NoTitleBar"
+app_key=""
+app_channel=""
+developer="qwe12345678"
+description=""
+debugmode=true
+user_permission={
+  "INTERNET",
+  "RECORD_AUDIO",
+  "VIBRATE",
+  "WRITE_EXTERNAL_STORAGE"
+}

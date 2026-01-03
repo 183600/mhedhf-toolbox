@@ -1,0 +1,453 @@
+itemc={
+  LinearLayout,
+  orientation="horizontal",
+  layout_width="fill",
+  -- layout_height='44dp';
+  --id="fpll",
+  {
+    ImageView;
+    -- src=图标;
+    layout_width='0dp';
+    layout_height='56dp';
+    layout_gravity='left|center';
+    layout_margin='0dp';
+    layout_marginLeft='0dp';
+    id='菜cd单';
+    ColorFilter=0xff2c2c2c;--设置图片着色
+    onClick=function()
+    end
+  };
+  {
+    LinearLayout;
+    layout_width="fill";
+    layout_height="52dp";
+    orientation="vertical";
+    layout_marginLeft="14dp";
+    {
+      TextView;
+      id="srct";
+      -- layout_height="40dp";
+      layout_width="fill";
+      Typeface=字体("Product2");
+      textColor=0xff2c2c2c,
+      gravity="left|bottom",
+      textSize="15sp",
+    };
+    {
+      TextView;
+      id="srcb";
+      -- layout_height="40dp";
+      layout_width="fill";
+      Typeface=字体("Product2");
+      textColor="#808080",
+      gravity="left",
+      layout_marginTop="6dp";
+      textSize="12.5sp",
+    };
+
+  };
+
+}
+uuuu=
+{
+  LinearLayout;--线性布局
+  Orientation='vertical';--布局方向
+  layout_width='fill';--布局宽度
+  layout_height='fill';--布局高度
+  id='简体繁体火星文转换背景LinearLayout';
+  background=背景3,
+          {
+      LinearLayout;--线性布局
+      id='标题栏承载器';
+      layout_width='fill';--布局宽度
+      Orientation='vertical';--布局方向
+    };
+  {
+    LinearLayout,
+    orientation="vertical",
+    --padding="18dp",
+    layout_width="fill",
+
+    --[=[  {
+      CardView,
+      layout_width="fill",
+      layout_height="48dp",
+      cardElevation="0dp",
+      radius="0dp";
+      --layout_marginTop='0dp';
+      --  layout_margin="16dp";
+      Elevation="0dp";
+      background="#00000000";
+      --  layout_weight=1,
+      {
+        LinearLayout;
+        -- layout_weight="1";
+        layout_height="wrap_content";
+        orientation="horizontal";
+        layout_width="fill";
+        background="#00000000";
+        {
+          CardView;
+          radius="0dp";
+          layout_weight="1";
+          layout_margin="0dp";
+          Elevation="0dp";
+          layout_width="fill";
+          layout_height="wrap_content";
+          background=卡片;
+          background="#00000000";
+          {
+            TextView;
+            layout_height="48dp",
+            layout_width="match_parent";
+            layout_margin="0dp";
+            Typeface=字体("Product2");
+            --InputType="number";--设置只可输入数字
+            background="#00000000";
+            gravity="center";
+            textColor=文字;
+            hintTextColor=文字123;
+            id="要换算的单位m";
+            text="米",
+            -- InputType="number";--设置只可输入数字
+            hint="要换算的单位";
+            textSize="16dp",
+            onClick=function()
+              pop=PopupMenu(activity,要换算的单位m)
+              menu=pop.Menu
+              menu.add("简体").onMenuItemClick=function(a)
+                要换算的单位m.text="简体"
+              end
+              menu.add("繁体").onMenuItemClick=function(a)
+                要换算的单位m.text="繁体"
+              end
+              menu.add("火星文").onMenuItemClick=function(a)
+                要换算的单位m.text="火星文"
+              end
+              pop.show()--显示@音六站长～
+
+            end
+          };
+        };
+        {
+          LinearLayout;
+          gravity="center";
+          layout_width="48dp";
+          layout_height="48dp",
+          background="#00000000";
+          id="切换";
+          {
+            ImageView;
+            layout_height="28dp";
+            src="fanyi/img/recording_change.png";
+            --id="Sideslip1";
+            -- colorFilter=io.open("/data/data/"..activity.getPackageName().."/顶栏部件颜色储存.xml"):read("*a");
+            layout_width="25dp";
+          };
+          --[[onClick=function()
+            换算后的=换算后的单位m.text
+            要换算的=要换算的单位m.text
+            要换算的单位m.text=换算后的
+            换算后的单位m.text=要换算的
+          end,]]
+        };
+        {
+          CardView;
+          radius="0dp";
+          layout_weight="1";
+          layout_margin="0dp";
+          Elevation="0dp";
+          layout_width="fill";
+          -- layout_marginTop='0dp';
+          layout_height="wrap_content";
+          background="#00000000";
+          {
+            TextView;
+            layout_height="48dp",
+            layout_width="match_parent";
+            layout_margin="0dp";
+            Typeface=字体("Product2");
+            background="#00000000";
+            --   InputType="number";--设置只可输入数字
+            gravity="center";
+            textColor=文字;
+            hintTextColor=文字123;
+            text="厘米",
+            id="换算后的单位m";
+            --InputType="number";--设置只可输入数字
+            hint="换算后的单位";
+            textSize="16dp",
+            onClick=function()
+              pop=PopupMenu(activity,换算后的单位m)
+              menu=pop.Menu
+              menu.add("简体").onMenuItemClick=function(a)
+                换算后的单位m.text="简体"
+              end
+              menu.add("繁体").onMenuItemClick=function(a)
+                换算后的单位m.text="繁体"
+              end
+              menu.add("火星文").onMenuItemClick=function(a)
+                换算后的单位m.text="火星文"
+              end
+              pop.show()--显示@音六站长～
+
+            end
+          };
+        };
+      };
+    };]=]
+    {
+      CardView;
+      radius="8dp";
+      layout_width="match_parent";
+      Elevation="0dp";
+      layout_height="24%h",
+      background=卡片;
+      --layout_marginTop='0dp';
+      layout_margin="16dp",
+      {
+        LinearLayout,
+        orientation="vertical",
+        layout_width="match_parent",
+        layout_height="fill",
+
+        {
+          EditText,
+          layout_width="fill",
+          backgroundColor=0,
+          layout_height="fill",
+          textSize="18sp",
+          --   paddingTop='0dp';
+          textColor=文字色,
+          id="fromURL",
+          textColor=文字;
+          hintTextColor=文字123;
+          Typeface=字体("Product2");
+          gravity="top",
+          minLines=6,
+          hint="要转换的内容",
+          padding="16dp",
+          --   hintTextColor=次要文字色,
+        },
+      },
+    },
+    {
+      CardView,
+      layout_width="match_parent",
+      --layout_height="56dp",
+      cardElevation="0dp",
+      radius="8dp";
+      --    layout_marginTop='0dp';
+      layout_margin="16dp";
+      --  layout_width="50%w";
+      Elevation="0dp";
+      background=卡片;
+      {
+        LinearLayout,
+        orientation="horizontal",
+        layout_width="fill",
+        gravity="center";
+        layout_gravity="center";
+        {
+          CardView;
+          radius="0dp";
+          layout_weight="1";
+          layout_margin="0dp";
+          Elevation="0dp";
+          -- layout_width="50%w";
+          -- layout_marginTop='0dp';
+          layout_height="wrap_content";
+          background="#00000000";
+          {
+            TextView;
+            layout_height="48dp",
+            layout_width="match_parent";
+            layout_margin="0dp";
+            Typeface=字体("Product2");
+            background="#00000000";
+            --   InputType="number";--设置只可输入数字
+            gravity="center";
+            textColor=文字;
+            hintTextColor=文字123;
+            text="转为火星文",
+            id="换算后的单位m";
+            --InputType="number";--设置只可输入数字
+            hint="换算后的单位";
+            textSize="16dp",
+            onClick=function()
+              pop=PopupMenu(activity,换算后的单位m)
+              menu=pop.Menu
+              menu.add("转为简体").onMenuItemClick=function(a)
+                换算后的单位m.text="转为简体"
+              end
+              menu.add("转为繁体").onMenuItemClick=function(a)
+                换算后的单位m.text="转为繁体"
+              end
+              menu.add("转为火星文").onMenuItemClick=function(a)
+                换算后的单位m.text="转为火星文"
+              end
+              pop.show()--显示@音六站长～
+
+            end
+          };
+        };
+        {
+          LinearLayout,
+          orientation="horizontal",
+          layout_width="fill",
+          gravity="center";
+          layout_width='70dp';--卡片宽度
+          layout_height='70dp';--卡片高
+          -- layout_gravity="center";
+          {
+            CardView;
+
+            -- layout_gravity='bottom|right';--子控件在父布局中的对齐方式
+            CardElevation='3dp';--卡片阴影
+            layout_width='60dp';--卡片宽度
+            layout_height='60dp';--卡片高
+            radius='30dp';--卡片圆角
+            --layout_margin="12dp",
+            --   layout_marginLeft="44dp",
+            background=io.open("/data/data/"..activity.getPackageName().."/其他部件强调色储存.xml"):read("*a");
+            --  id="加密";      
+            layout_gravity="center";
+            {
+              LinearLayout;
+              layout_height="fill";
+              layout_width="fill";
+              id="加密URL";
+              Gravity='center';
+              onClick=function()
+                if 换算后的单位m.text=="转为简体" then
+                  转换类型="2s"
+                 elseif 换算后的单位m.text=="转为繁体" then
+                  转换类型="2t"
+                 elseif 换算后的单位m.text=="转为火星文" then
+                  转换类型="2h"
+                end
+                import "java.net.URLEncoder"
+                内容23=URLEncoder.encode(fromURL.text)
+                链接="https://api.jisuapi.com/fontconvert/convert?appkey=669ae211c1468c30&content="..内容23.."&type="..转换类型
+
+                --使用Http访问该网站，获取网页源码
+                Http.get(链接,nil,'utf8',nil,function(状态码,网页源码)
+                  结果=网页源码:match([[rcontent":"(.-)"]])
+                  resulURL.text=(结果)
+                end)
+
+              end,
+              {
+                ImageView;
+                layout_margin="10dp";
+                -- layout_marginLeft="36dp";
+                layout_width="27dp";
+                ColorFilter=0xffffffff;--给图标上色
+                layout_gravity="center";
+                src="png/qwe.png";
+                layout_height="27dp";
+
+              };
+            };
+          };
+        };
+      };
+    };
+    {
+      CardView,
+      layout_width="match_parent",
+      layout_height="28%h",
+      cardElevation="0dp",
+      radius="8dp";
+      --layout_marginTop='0dp';
+      layout_margin="16dp";
+      Elevation="0dp";
+      background=卡片;
+      id="resulAESCardView",
+
+      {
+        LinearLayout,
+        orientation="vertical",
+        layout_width="match_parent",
+        layout_height="fill",
+        {
+          LinearLayout,
+          orientation="horizontal",
+          layout_width="fill",
+          layout_height="56dp",
+          layout_margin="8dp";
+          --background="#ccaaee",
+          Gravity="center|left",
+          {
+            TextView,
+            layout_height="56dp",
+            layout_width="52%w",
+            Gravity="center|left",
+            paddingLeft="40",
+            textColor="#808080",
+            text="",
+            textSize="18sp",
+          },
+
+          {
+            ImageView,
+            src="img/trans_full_screen_normal",
+            layout_width="0",
+            layout_height="23dp",
+            layout_weight="1",
+            ColorFilter=0xff2c2c2c;--给图标上色
+            id="FullScreen",
+          },
+          {
+            ImageView,
+            src="img/trans_copy_normal",
+            layout_width="0",
+            layout_height="23dp",
+            layout_weight="1",
+            ColorFilter=0xff2c2c2c;--给图标上色
+            id="copy",
+          },
+          {
+            ImageView,
+            src="fanyi/img/trans_copy_normal",
+            layout_width="0",
+            layout_height="23dp",
+            layout_weight="1",
+            ColorFilter=文字;--给图标上色
+            id="URL复制",
+            onClick=function()
+              复制文本(resulURL.text)
+            end
+          },
+        },
+        {
+          TextView,
+          layout_width="fill",
+          textColor=文字色,
+          -- hint="短链接",
+          backgroundColor=0,
+          gravity="top",
+          layout_height="fill",
+          textSize="16dp",
+          padding="16dp",
+          textColor=文字;
+          hintTextColor=文字123;
+          paddingTop='0dp';
+          Typeface=字体("Product2");
+          id="resulURL",
+          --  textIsSelectable=true,
+        },
+      },
+    },
+  },
+
+};
+st=(loadlayout(uuuu))
+标题栏承载器.addView(loadlayout(获取标题栏("简体/繁体/火星文转换",简体繁体火星文转换背景LinearLayout,返回数据)))--添加控件
+添加页面到主页(st)--添加控件
+--分类查看工具背景外=分类查看工具背景外
+波纹(加密URL,0xFF7F7F7F)
+波纹(URL复制,0xFF7F7F7F)
+波纹(换算后的单位m,0xFF7F7F7F)
+--波纹(要换算的单位m,0xFF7F7F7F)
+--波纹(切换,0xFF7F7F7F)

@@ -1,0 +1,16 @@
+appname="表情生成"
+appver="1.0.0"
+appcode="100"
+appsdk="21"
+path_pattern=""
+packagename="com.six.emoj"
+theme="Theme_DeviceDefault_Light_NoActionBar"
+app_key=""
+app_channel=""
+developer="开发者"
+description="描述"
+debugmode=true
+user_permission={
+  "INTERNET",
+  "WRITE_EXTERNAL_STORAGE"
+}

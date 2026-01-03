@@ -1,0 +1,150 @@
+uuuu=
+{
+  LinearLayout;--线性布局
+  Orientation='vertical';--布局方向
+  layout_width='fill';--布局宽度
+  layout_height='fill';--布局高度
+  id='进制转换背景LinearLayout';
+  background=背景3,
+          {
+      LinearLayout;--线性布局
+      id='标题栏承载器';
+      layout_width='fill';--布局宽度
+      Orientation='vertical';--布局方向
+    };
+  {
+    LinearLayout,
+    orientation="vertical",
+    --padding="18dp",
+    layout_width="fill",
+    {
+      CardView,
+      layout_width="match_parent",
+      --layout_height="56dp",
+      cardElevation="0dp",
+      radius="8dp";
+      --    layout_marginTop='0dp';
+      layout_margin="16dp";
+      Elevation="0dp";
+      background=卡片;
+      {
+        EditText,
+        textSize="16dp",
+        backgroundColor=0,
+        hint="待转换内容",
+        padding="16dp",
+        layout_width="fill",
+        Typeface=字体("Product");
+        textColor=文字;
+        hintTextColor=文字123;
+        id="待转换内容",
+        singleLine=true,
+      },
+    },
+    {
+      CardView,
+      layout_width="match_parent",
+      --layout_height="56dp",
+      cardElevation="0dp",
+      radius="8dp";
+      --    layout_marginTop='0dp';
+      layout_margin="16dp";
+      Elevation="0dp";
+      background=卡片;
+      {
+        TextView,
+        textSize="16dp",
+        backgroundColor=0,
+        Text="十六进制",
+        padding="16dp",
+        layout_width="fill",
+        Typeface=字体("Product");
+        textColor=文字;
+        hintTextColor=文字123;
+        id="十六进制",
+        singleLine=true,
+        textIsSelectable=true,
+      },
+    },
+    {
+      CardView,
+      layout_width="match_parent",
+      --layout_height="56dp",
+      cardElevation="0dp",
+      radius="8dp";
+      --    layout_marginTop='0dp';
+      layout_margin="16dp";
+      Elevation="0dp";
+      background=卡片;
+      {
+        TextView,
+        textSize="16dp",
+        backgroundColor=0,
+        Text="十进制",
+        padding="16dp",
+        layout_width="fill",
+        Typeface=字体("Product");
+        textColor=文字;
+        hintTextColor=文字123;
+        id="十进制",
+        singleLine=true,
+        textIsSelectable=true,
+      },
+    },
+    {
+      CardView,
+      layout_width="match_parent",
+      --layout_height="56dp",
+      cardElevation="0dp",
+      radius="8dp";
+      --    layout_marginTop='0dp';
+      layout_margin="16dp";
+      Elevation="0dp";
+      background=卡片;
+      {
+        TextView,
+        textSize="16dp",
+        backgroundColor=0,
+        Text="八进制",
+        padding="16dp",
+        layout_width="fill",
+        Typeface=字体("Product");
+        textColor=文字;
+        hintTextColor=文字123;
+        id="八进制",
+        singleLine=true,
+        textIsSelectable=true,
+      },
+    },
+  },
+};
+st=(loadlayout(uuuu))
+标题栏承载器.addView(loadlayout(获取标题栏("进制转换",进制转换背景LinearLayout,返回数据)))--添加控件
+添加页面到主页(st)--添加控件
+--分类查看工具背景外=分类查看工具背景外
+待转换内容.addTextChangedListener{
+  onTextChanged=function(s)
+    xpcall(function()
+      十六进制.Text="十六进制:"..tostring(string.format("%#x",待转换内容.text))
+      十进制.Text="十进制:"..tostring(string.format("%d",待转换内容.text))
+    八进制.Text="八进制:"..tostring(string.format("%o",待转换内容.text))
+    end,function(e)
+      十六进制.Text="十六进制"
+      十进制.Text="十进制"
+八进制.Text="八进制"
+    end)
+  end}
+--[[function 转换()
+  task(200,function()
+    十六进制t=十六进制.Text
+    十进制t=十进制.Text
+    xpcall(function()
+      十六进制.Text=string.format("%#x",十进制.text)
+      十进制.Text=string.format("%d",十六进制t)
+    end,function(e)
+
+    end)
+    转换()
+  end)
+end
+转换()]]

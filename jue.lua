@@ -1,0 +1,231 @@
+itemc={
+  LinearLayout,
+  orientation="horizontal",
+  layout_width="fill",
+  -- layout_height='44dp';
+  --id="fpll",
+  {
+    ImageView;
+    -- src=图标;
+    layout_width='0dp';
+    layout_height='56dp';
+    layout_gravity='left|center';
+    layout_margin='0dp';
+    layout_marginLeft='0dp';
+    id='菜cd单';
+    ColorFilter=0xff2c2c2c;--设置图片着色
+    onClick=function()
+    end
+  };
+  {
+    LinearLayout;
+    layout_width="fill";
+    layout_height="52dp";
+    orientation="vertical";
+    layout_marginLeft="14dp";
+    {
+      TextView;
+      id="srct";
+      -- layout_height="40dp";
+      layout_width="fill";
+      Typeface=字体("Product2");
+      textColor=0xff2c2c2c,
+      gravity="left|bottom",
+      textSize="15sp",
+    };
+    {
+      TextView;
+      id="srcb";
+      -- layout_height="40dp";
+      layout_width="fill";
+      Typeface=字体("Product2");
+      textColor="#808080",
+      gravity="left",
+      layout_marginTop="6dp";
+      textSize="12.5sp",
+    };
+
+  };
+
+}
+uuuu=
+{
+  LinearLayout;--线性布局
+  Orientation='vertical';--布局方向
+  layout_width='fill';--布局宽度
+  layout_height='fill';--布局高度
+  id='做决定背景LinearLayout';
+  background=背景3,
+            {
+      LinearLayout;--线性布局
+      id='标题栏承载器';
+      layout_width='fill';--布局宽度
+      Orientation='vertical';--布局方向
+    };
+  {
+    CardView;--卡片控件
+    layout_width="fill";
+    elevation="0dp";
+    radius="8dp";--4dp
+    id="vngggggg";
+    background=卡片;
+    layout_margin="16dp";
+    --  layout_margin="0dp";--10dp   
+    layout_gravity="center";
+    layout_height="48%h";
+    {
+      LinearLayout,
+      orientation="vertical",
+      layout_width="match_parent",
+      layout_height="fill",
+      {
+        LinearLayout,
+        orientation="horizontal",
+        layout_width="fill",
+        layout_height="44dp",
+        --background="#ccaaee",
+        Gravity="center|left",
+        {
+          TextView,
+          layout_height="44dp",
+          layout_width="52%w",
+          Gravity="left",
+          paddingLeft="40",
+          textColor="#808080",
+          text="",
+          textSize="18sp",
+        },
+        {
+          ImageView,
+          src="img/trans_full_screen_normal",
+          layout_width="0",
+          layout_height="23dp",
+          layout_marginBottom="0dp",
+          layout_weight="1",
+          ColorFilter=0xff2c2c2c;--给图标上色
+          id="FullScreen",
+        },
+        {
+          ImageView,
+          src="img/trans_copy_normal",
+          layout_width="0",
+          layout_marginBottom="0dp",
+          layout_height="23dp",
+          layout_weight="1",
+          ColorFilter=0xff2c2c2c;--给图标上色
+          id="copy",
+        },
+        {
+          ImageView,
+          src="png/plus.png",
+          layout_width="0",
+          layout_marginBottom="0dp",
+          layout_height="23dp",
+          layout_weight="1",
+          ColorFilter=文字;--给图标上色
+          id="share",
+        },
+      },
+      {
+        TextView;
+        padding="16dp",
+        paddingTop='0dp';
+        textColor=文字;
+        -- layout_gravity="center";
+        textSize="16sp";
+        Typeface=字体("Product");
+        id="TextView";
+      };
+    };
+  };
+  {
+    TextView;
+    --  hint="待生成";
+    gravity="center";
+    layout_gravity="center";
+    textSize="36sp";
+    layout_margin="60dp";
+    layout_width=-1,
+    layout_height=-1,
+    layout_weight=1,
+    textColor=文字;
+    Typeface=字体("Product2");
+    id="显示结果";
+  };
+  {
+    CardView;--卡片控件
+    id="floatbuttonm";
+    layout_gravity="right|bottom";
+    CardElevation='3dp';--卡片阴影
+    --adjustViewBounds=true,
+    layout_margin="24dp",
+    layout_width='60dp';--卡片宽度
+    layout_height='60dp';--卡片高
+    radius='30dp';--卡片圆角
+    CardBackgroundColor=io.open("/data/data/"..activity.getPackageName().."/其他部件强调色储存.xml"):read("*a");--卡片背景颜色--#F17F42
+    {
+      LinearLayout;
+      orientation="horizontal";
+      layout_gravity="center";
+      Gravity="center",
+      id="bc2";
+      {
+        ImageView;
+        layout_margin="10dp";
+        -- layout_marginLeft="36dp";
+        layout_width="27dp";
+        ColorFilter=0xffffffff;--给图标上色
+        layout_gravity="center";
+        src="png/qwe.png";--获得当前网页的图标   ;
+        layout_height="27dp";
+      };
+    };
+  };
+
+};
+st=(loadlayout(uuuu))
+标题栏承载器.addView(loadlayout(获取标题栏("做决定",做决定背景LinearLayout,返回数据)))--添加控件
+添加页面到主页(st)--添加控件
+--分类查看工具背景外=分类查看工具背景外
+
+bc2.onClick=function(v)
+  if #列表==0 then
+    print("没有项目")
+  else
+  显示结果.text=(列表[math.random(1,#列表)])
+  end
+  end
+share.onClick=function(v)
+  --输入对话框（自定义布局对话框，带输入框的）
+  InputLayout={
+    LinearLayout;
+    orientation="vertical";--重力属性
+    Focusable=true,--可聚焦
+    FocusableInTouchMode=true,--可聚焦在触摸模式下，可变色
+
+    {
+      EditText;--编辑框控件
+      id="edit";
+      layout_width='86%w';--编辑框宽度
+      layout_marginTop='8dp';--布局顶距
+      layout_gravity="center",--重力属性
+      Hint='内容';--设置编辑框为空时的提示文字
+    };
+  };
+
+  AlertDialog.Builder(this)
+  .setTitle("添加项目")--设置标题
+  .setView(loadlayout(InputLayout))--设置布局
+  .setPositiveButton("确定",function(v)--设置积极按钮
+    if TextView.text=="" then
+      TextView.text=edit.text
+     else
+      TextView.text=TextView.text.."、"..edit.text
+    end
+    table.insert(列表,edit.text)
+  end)
+  .setNegativeButton("取消",nil)--设置消极按钮
+  .show()--显示弹窗
+end
+波纹(share,0xFF7F7F7F)
+波纹(bc2,0xFF7F7F7F)
